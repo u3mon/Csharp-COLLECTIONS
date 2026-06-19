@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C# Collections\bin\Debug\net10.0\C# Collections.exe
+C:\Users\user\Desktop\C# Collections\bin\Debug\net10.0\C# Collections.deps.json
+C:\Users\user\Desktop\C# Collections\bin\Debug\net10.0\C# Collections.runtimeconfig.json
+C:\Users\user\Desktop\C# Collections\bin\Debug\net10.0\C# Collections.dll
+C:\Users\user\Desktop\C# Collections\bin\Debug\net10.0\C# Collections.pdb
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\C# Collections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\C# Collections.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\C# Collections.AssemblyInfo.cs
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\C# Collections.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\C# Collections.dll
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\refint\C# Collections.dll
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\C# Collections.pdb
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\C# Collections.genruntimeconfig.cache
+C:\Users\user\Desktop\C# Collections\obj\Debug\net10.0\ref\C# Collections.dll
